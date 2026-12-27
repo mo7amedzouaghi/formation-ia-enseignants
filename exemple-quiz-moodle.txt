@@ -1,0 +1,71 @@
+// Quiz : créer et gérer des mots de passe solides (10 questions, format GIFT)
+
+::Q01::Quel mot de passe fictif est le plus solide ? {
+  =Une longue phrase de plusieurs mots sans lien entre eux#Exact \: la longueur et l'imprévisibilité le rendent difficile à deviner.
+  ~Un prénom suivi d'une année de naissance#Ces informations sont faciles à trouver.
+  ~Un mot courant avec une majuscule au début#Un mot courant se devine vite, même avec une majuscule.
+  ~Une suite de touches voisines sur le clavier#Ces suites sont testées en premier.
+}
+
+::Q02::Pourquoi utiliser un mot de passe différent par compte ? {
+  ~Pour se connecter plus rapidement#La vitesse ne change pas.
+  ~Pour respecter une limite de caractères#Aucun rapport avec la longueur.
+  =Pour qu'une fuite ne touche pas les autres comptes#Exact \: les autres comptes restent protégés.
+  ~Pour ne plus avoir à se déconnecter#Il faut toujours se déconnecter d'un poste partagé.
+}
+
+::Q03::À quoi sert un gestionnaire de mots de passe ? {
+  ~À partager ses mots de passe avec ses amis#Un mot de passe ne se partage pas.
+  =À créer et conserver des mots de passe différents#Exact \: il suffit de retenir le mot de passe principal.
+  ~À supprimer les virus de l'ordinateur#C'est le rôle d'un antivirus.
+  ~À accélérer la connexion Internet#Il n'a aucun effet sur le débit.
+}
+
+::Q04::Que demande la double authentification ? {
+  ~Deux adresses e-mail différentes#Une seconde adresse n'est pas une preuve d'identité à la connexion.
+  ~Le même mot de passe saisi deux fois#Répéter le mot de passe n'ajoute aucune preuve.
+  ~Deux personnes devant l'écran#Une seule personne suffit.
+  =Une seconde preuve en plus du mot de passe#Exact \: par exemple un code ou une validation sur le téléphone.
+}
+
+::Q05::Un ami demande votre mot de passe pour vous aider. Que faire ? {
+  =Refuser et chercher une autre façon d'être aidé#Exact \: un mot de passe reste personnel.
+  ~Le lui envoyer puis effacer le message#Le message peut avoir été lu ou copié.
+  ~Le lui dire uniquement à l'oral#Même à l'oral, il n'est plus secret.
+  ~Lui donner celui d'un ancien compte#Un ancien compte peut encore contenir des données.
+}
+
+::Q06::Un site annonce une fuite de ses mots de passe. Que faire en premier ? {
+  ~Attendre un second message du site#Attendre laisse le compte exposé.
+  ~Supprimer son navigateur#Le navigateur n'est pas en cause.
+  =Changer le mot de passe de ce site et de tout compte qui l'utilise aussi#Exact \: il faut agir partout où il a été réutilisé.
+  ~Créer un second compte sur ce site#L'ancien compte resterait exposé.
+}
+
+::Q07::Où vaut-il mieux ne pas enregistrer son mot de passe ? {
+  ~Dans un gestionnaire de mots de passe#C'est un outil prévu pour cela.
+  =Dans le navigateur d'un ordinateur partagé#Exact \: l'utilisateur suivant pourrait ouvrir le compte.
+  ~Dans sa mémoire#La mémoire ne pose pas ce problème.
+  ~Dans un gestionnaire protégé sur son téléphone#Un téléphone verrouillé et un outil protégé conviennent.
+}
+
+::Q08::Après avoir utilisé un ordinateur du lycée, il faut \: {
+  ~éteindre seulement l'écran#La session reste ouverte.
+  ~fermer seulement l'onglet#La session peut rester ouverte.
+  ~réduire la fenêtre#La session reste ouverte.
+  =se déconnecter de ses comptes#Exact \: la personne suivante n'aura pas accès au compte.
+}
+
+::Q09::Quelle information ne doit pas servir de mot de passe ? {
+  =Sa date de naissance#Exact \: elle est facile à trouver.
+  ~Une suite aléatoire longue#Elle est difficile à deviner.
+  ~Une phrase inventée et longue#Elle est solide si elle est longue et imprévisible.
+  ~Un mot de passe créé par un gestionnaire#Il est solide et unique.
+}
+
+::Q10::Un message demande votre mot de passe pour « vérifier » votre compte. C'est probablement \: {
+  ~une mise à jour normale#Une mise à jour ne demande pas d'envoyer son mot de passe.
+  ~une obligation légale#Aucun service sérieux ne le demande par message.
+  =une tentative d'hameçonnage#Exact \: ne pas répondre et ouvrir le site soi-même.
+  ~une sauvegarde automatique#Une sauvegarde ne demande pas cela.
+}

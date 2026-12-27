@@ -12,7 +12,12 @@ Formateur : M. Zouaghi Mohamed.
 | 3 | [Micro-scénarisation et développement](module-3-micro-scenarisation.md) | Fiche de séance, support, quiz |
 | 4 | [Implémentation sur Moodle](module-4-moodle.md) | Cours Moodle fonctionnel |
 
-[Évaluation et attestation](evaluation-attestation.md)
+## Autres documents
+
+- [Évaluation et attestation](evaluation-attestation.md)
+- [Guide du formateur](guide-formateur.md)
+- [Exemple complet, du module 1 au module 4](exemple-complet.md)
+- [Quiz d'exemple à importer dans Moodle (GIFT)](exemple-quiz-moodle.txt)
 
 ## Organisation en ligne
 
