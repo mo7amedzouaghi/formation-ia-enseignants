@@ -11,7 +11,7 @@
 | Qualité et vérification des prompts | 4 |
 | Cohérence du macro-scénario | 4 |
 | Fiche de séance et ressources | 6 |
-| Espace Moodle fonctionnel | 6 |
+| Cours Google Classroom fonctionnel | 6 |
 | **Total** | **20** |
 
 ## Modèle d'attestation
@@ -20,7 +20,7 @@
 
 Je soussigné, M. Zouaghi Mohamed, formateur, atteste que M. / Mme ……………………………, enseignant(e) à ……………………………, a suivi et validé la formation « Intégrer l'IA dans l'enseignement », d'une durée de 16 heures en ligne, du …… / …… / …… au …… / …… / …… .
 
-Modules validés : Ingénierie du prompting ; Macro-scénarisation via l'IA ; Micro-scénarisation et développement via l'IA ; Implémentation sur Moodle.
+Modules validés : Ingénierie du prompting ; Macro-scénarisation via l'IA ; Micro-scénarisation et développement via l'IA ; Mise en ligne avec Google Classroom.
 
 Note obtenue : …… / 20
 

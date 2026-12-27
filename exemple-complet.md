@@ -38,15 +38,13 @@ Cet exemple suit un même thème du module 1 au module 4. Le thème convient à 
 
 ## Module 4 : mise en ligne
 
-1. Section « Avant la séance » : une page présentant le personnage fictif.
-2. Section « Pendant la séance » : les 6 mots de passe à classer et le quiz.
-3. Section « Après la séance » : le devoir « fiche de conseils », visible après la réussite du quiz.
+1. Thème « Avant la séance » : un support présentant le personnage fictif.
+2. Thème « Pendant la séance » : les 6 mots de passe à classer et le quiz.
+3. Thème « Après la séance » : le devoir « fiche de conseils », programmé pour la fin de la séance.
 
-### Importer le quiz
+### Créer le quiz
 
-1. Télécharger [exemple-quiz-moodle.txt](exemple-quiz-moodle.txt).
-2. Dans le cours : **Banque de questions**, puis **Importer**.
-3. Choisir **Format GIFT**, déposer le fichier et valider.
-4. Ajouter les questions importées à l'activité **Test**.
-
-L'emplacement et le nom exact des menus peuvent varier selon la version de Moodle.
+1. Ouvrir le [quiz d'exemple](exemple-quiz.md).
+2. Dans Classroom, créer un devoir avec questionnaire et ouvrir le formulaire joint.
+3. Copier chaque question, ses choix, la bonne réponse et l'explication.
+4. Répondre soi-même au quiz pour vérifier la note.

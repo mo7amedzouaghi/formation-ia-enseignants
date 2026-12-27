@@ -10,7 +10,7 @@ Formateur : M. Zouaghi Mohamed.
 | 1 | [Ingénierie du prompting](module-1-prompting.md) | 5 prompts testés |
 | 2 | [Macro-scénarisation via l'IA](module-2-macro-scenarisation.md) | Scénario d'un chapitre |
 | 3 | [Micro-scénarisation et développement](module-3-micro-scenarisation.md) | Fiche de séance, support, quiz |
-| 4 | [Implémentation sur Moodle](module-4-moodle.md) | Cours Moodle fonctionnel |
+| 4 | [Mise en ligne avec Google Classroom](module-4-classroom.md) | Cours Classroom fonctionnel |
 
 ## Autres documents
 
@@ -18,18 +18,17 @@ Formateur : M. Zouaghi Mohamed.
 - [Évaluation et attestation](evaluation-attestation.md)
 - [Guide du formateur](guide-formateur.md)
 - [Exemple complet, du module 1 au module 4](exemple-complet.md)
-- [Quiz d'exemple à importer dans Moodle (GIFT)](exemple-quiz-moodle.txt)
+- [Quiz d'exemple pour Google Forms](exemple-quiz.md)
 
 ## Organisation en ligne
 
 - 4 séances en direct (Google Meet, Teams ou BigBlueButton), avec partage d'écran et salles virtuelles.
-- Un espace Moodle pour les ressources et le dépôt des livrables.
-- Un forum pour les questions entre les séances.
+- Un cours Google Classroom pour les ressources, le dépôt des livrables et les questions entre les séances.
 - Chaque participant travaille sur un chapitre de sa propre matière, du module 1 au module 4.
 
 ## Matériel du participant
 
-Ordinateur avec micro, connexion stable, compte sur un assistant IA, compte Moodle avec le rôle enseignant sur un cours d'essai.
+Ordinateur avec micro, connexion stable, compte sur un assistant IA, compte Google (un compte personnel suffit pour la formation).
 
 ## Règle commune
 

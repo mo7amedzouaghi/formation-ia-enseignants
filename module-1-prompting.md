@@ -35,4 +35,4 @@ Pour chacun : tester, noter le défaut principal, améliorer, retester.
 
 Échanger sa fiche avec un collègue et contrôler : exactitude, conformité au programme officiel, niveau de langue, absence de biais.
 
-**Livrable :** la fiche des 5 prompts, déposée sur Moodle avant le module 2.
+**Livrable :** la fiche des 5 prompts, déposée sur Google Classroom avant le module 2.
