@@ -14,6 +14,7 @@ Formateur : M. Zouaghi Mohamed.
 
 ## Autres documents
 
+- [Site de la formation](index.html) : cours, activités et auto-évaluations (charte Sidi Bou Saïd)
 - [Évaluation et attestation](evaluation-attestation.md)
 - [Guide du formateur](guide-formateur.md)
 - [Exemple complet, du module 1 au module 4](exemple-complet.md)
